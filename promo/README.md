@@ -10,6 +10,7 @@
 | `cover-instagram.png` | **Обложка для публикации Instagram** — та же обложка для публикации ровно 1080×1350, PNG sRGB. Её и загружать в пост: Instagram показывает ленту шириной 1080, а всё крупнее сам уменьшает и пережимает |
 | `cover-page-2.png` | **Обложка для публикации страница 2** — вторая страница карусели, 2160×2700, экспорт ×2 из Figma: кадр «Обложка для публикации страница 2» на Page 1 рядом с обложкой ([577:1319](https://www.figma.com/design/TTgHWki3flpBiQ6U9XQF7I/?node-id=577-1319)), из слоёв, без картинок (г334, 2026-11-21). «We’d love your feedback», «Thanks for watching», купон с knessetquiz.org и «Follow us» с настоящими адресами (всё содержимое на 40 выше, чем в г327): LinkedIn /in/taliya-kalman, /in/oleg-kalman; GitHub /Oleg378, /taliya-web; Behance /taliyakalman |
 | `cover-page-2-instagram.png` | Та же страница 2 для Instagram — ровно 1080×1350, PNG sRGB, сделана так же, как `cover-instagram.png` |
+| `post-instagram.txt` | **Текст поста для Instagram** (2026-11-29) — подпись к карусели, пост от первого лица со ссылкой на соавтора; жирные слова и цифры набраны символами Unicode (Instagram не умеет жирный), поэтому копировать файл целиком. Числа взяты из данных: 11 768 — законопроекты двух созывов, разобранные по темам (`data/directions/labels/batch_*.jsonl`), 6 666 — законопроекты 123 тем квиза (`export/stats.json` → `bills`), 123 — темы с вопросами (`statements`); при новой выгрузке данных числа сверить |
 
 ## Карусель для Instagram
 
@@ -18,6 +19,8 @@
 1. «Обложка для публикации Instagram» — `cover-instagram.png`; с анимацией — «GIF для публикации в Instagram» (`cover-instagram.gif`; в ленту загружать её видео
    `cover-instagram.mp4` — GIF как файл Instagram в ленту не принимает).
 2. «Обложка для публикации страница 2» — `cover-page-2-instagram.png`.
+
+Подпись к посту — `post-instagram.txt`.
 
 Оба файла 1080×1350, выгружены одинаково (раздел ниже).
 

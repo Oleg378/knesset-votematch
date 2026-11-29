@@ -1,0 +1,12 @@
+What if you voted based on real Knesset bills?
+👉 https://knessetquiz.org/
+
+@kalman and I are excited to share our project, 𝐕𝐨𝐭𝐞 𝐌𝐚𝐭𝐜𝐡 𝐐𝐮𝐢𝐳 🇮🇱
+
+𝟏𝟏,𝟕𝟔𝟖 bills + roll-call votes from two Knessets, analyzed
+𝟔,𝟔𝟔𝟔 grouped into 𝟏𝟐𝟑 topics where parties disagree
+
+The actual laws behind every match are linked to the Knesset website. The questions flex with your answers, pulling your closest lists apart.
+
+#IsraelElections2026 #CivicTech #DataAnalysis #ProductDesign #AI
+Would love to hear what you think 👇
